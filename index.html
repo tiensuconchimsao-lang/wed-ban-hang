@@ -1,0 +1,407 @@
+<!DOCTYPE html>
+<html lang="vi">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>chợ đồ cũ 24h | Premium Electronics & Gadgets</title>
+  <meta name="description"
+    content="Discover the latest in premium electronics and smart gadgets with chợ đồ cũ 24h. Shop now for exclusive deals on top-tier tech.">
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap"
+    rel="stylesheet">
+
+  <!-- FontAwesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+  <!-- Custom CSS -->
+  <link rel="stylesheet" href="style.css">
+  <script>
+    (function () {
+      const currentTheme = localStorage.getItem('theme') || (window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
+      if (currentTheme === 'dark') {
+        document.documentElement.setAttribute('data-theme', 'dark');
+      }
+    })();
+  </script>
+</head>
+
+<body>
+
+  <!-- Header -->
+  <header class="header" id="header">
+    <div class="container header-container">
+      <a href="index.html" class="logo">
+        <i class="fa-solid fa-microchip"></i>
+        <span>Chợ Đồ Cũ</span>24h
+      </a>
+
+      <nav class="nav" id="nav-menu">
+        <a href="index.html" class="nav-link active">Trang chủ</a>
+        <a href="products.html" class="nav-link">Sản phẩm</a>
+        <a href="#categories" class="nav-link">Danh mục</a>
+        <a href="about.html" class="nav-link">Về chúng tôi</a>
+      </nav>
+
+      <div class="header-actions">
+        <button class="icon-btn theme-toggle" aria-label="Toggle Theme"></button>
+        <button class="icon-btn" aria-label="Search">
+          <i class="fa-solid fa-magnifying-glass"></i>
+        </button>
+        <button class="icon-btn" aria-label="User Account">
+          <i class="fa-regular fa-user"></i>
+        </button>
+        <a href="cart.html" class="icon-btn" aria-label="Shopping Cart">
+          <i class="fa-solid fa-bag-shopping"></i>
+          <span class="cart-count">3</span>
+        </a>
+        <button class="menu-toggle" id="menu-toggle" aria-label="Toggle Menu">
+          <i class="fa-solid fa-bars"></i>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero" id="home">
+    <div class="container">
+      <div class="hero-content">
+        <h1>Công nghệ Tương lai <br><span>Trong Tầm Tay</span> Bạn</h1>
+        <p>Khám phá bộ sưu tập thiết bị điện tử cao cấp và gia dụng thông minh với thiết kế tối giản, hiệu suất vượt
+          trội.</p>
+        <div class="hero-btns">
+          <a href="products.html" class="btn btn-primary">Mua ngay <i class="fa-solid fa-arrow-right"></i></a>
+          <a href="#categories" class="btn btn-outline" style="margin-left: 1rem;">Khám phá <i
+              class="fa-solid fa-compass"></i></a>
+        </div>
+      </div>
+      <div class="hero-image">
+        <!-- Modern Tech Setup Image -->
+        <img
+          src="https://images.unsplash.com/photo-1593640408182-31c70c8268f5?ixlib=rb-1.2.1&auto=format&fit=crop&w=1000&q=80"
+          alt="Premium Tech Gadgets Setup">
+      </div>
+    </div>
+  </section>
+
+  <!-- Benefits Section -->
+  <section class="benefits">
+    <div class="container">
+      <div class="benefits-grid">
+        <div class="benefit-card">
+          <div class="benefit-icon">
+            <i class="fa-solid fa-truck-fast"></i>
+          </div>
+          <div class="benefit-info">
+            <h3>Giao hàng hỏa tốc</h3>
+            <p>Miễn phí cho đơn từ 2 triệu VNĐ</p>
+          </div>
+        </div>
+        <div class="benefit-card">
+          <div class="benefit-icon">
+            <i class="fa-solid fa-shield-halved"></i>
+          </div>
+          <div class="benefit-info">
+            <h3>Bảo hành 24 tháng</h3>
+            <p>Đổi mới trong 30 ngày đầu tiên</p>
+          </div>
+        </div>
+        <div class="benefit-card">
+          <div class="benefit-icon">
+            <i class="fa-solid fa-headset"></i>
+          </div>
+          <div class="benefit-info">
+            <h3>Hỗ trợ 24/7</h3>
+            <p>Giải đáp mọi thắc mắc kỹ thuật</p>
+          </div>
+        </div>
+        <div class="benefit-card">
+          <div class="benefit-icon">
+            <i class="fa-regular fa-credit-card"></i>
+          </div>
+          <div class="benefit-info">
+            <h3>Thanh toán an toàn</h3>
+            <p>Bảo mật 100% mọi giao dịch</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Categories -->
+  <section class="categories" id="categories">
+    <div class="container">
+      <div class="text-center">
+        <h2 class="section-title">Danh mục Nổi bật</h2>
+        <p class="mb-5"
+          style="color: var(--gray-500); max-width: 600px; margin-left: auto; margin-right: auto; margin-top: 1rem;">Lựa
+          chọn từ các dòng sản phẩm công nghệ hàng đầu, thiết kế tinh xảo và tính năng mạnh mẽ.</p>
+      </div>
+
+      <div class="categories-grid">
+        <a href="products.html?category=audio" class="category-card">
+          <img
+            src="https://images.unsplash.com/photo-1505740420928-5e560c06d30e?ixlib=rb-1.2.1&auto=format&fit=crop&w=800&q=80"
+            alt="Audio & Headphones">
+          <div class="category-content">
+            <h3>Âm thanh Cao cấp</h3>
+            <span>Khám phá <i class="fa-solid fa-arrow-right"></i></span>
+          </div>
+        </a>
+        <a href="products.html?category=wearables" class="category-card" style="grid-row: span 2; height: auto;">
+          <img
+            src="https://images.unsplash.com/photo-1523275335684-37898b6baf30?ixlib=rb-1.2.1&auto=format&fit=crop&w=800&q=80"
+            alt="Smart Watches">
+          <div class="category-content">
+            <h3>Thiết bị Đeo Thông minh</h3>
+            <span>Khám phá <i class="fa-solid fa-arrow-right"></i></span>
+          </div>
+        </a>
+        <a href="products.html?category=gaming" class="category-card">
+          <img
+            src="https://images.unsplash.com/photo-1598550476439-6847785fcea6?ixlib=rb-1.2.1&auto=format&fit=crop&w=800&q=80"
+            alt="Gaming Gear">
+          <div class="category-content">
+            <h3>Gaming Gear</h3>
+            <span>Khám phá <i class="fa-solid fa-arrow-right"></i></span>
+          </div>
+        </a>
+        <a href="products.html?category=cameras" class="category-card" style="grid-column: span 2;">
+          <img
+            src="https://images.unsplash.com/photo-1516035069371-29a1b244cc32?ixlib=rb-1.2.1&auto=format&fit=crop&w=1200&q=80"
+            alt="Cameras & Photography">
+          <div class="category-content">
+            <h3>Máy ảnh & Nhiếp ảnh</h3>
+            <span>Khám phá <i class="fa-solid fa-arrow-right"></i></span>
+          </div>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Featured Products Section -->
+  <section class="products-section">
+    <div class="container">
+      <div class="section-header">
+        <div>
+          <h2 class="section-title">Sản phẩm Mới nhất</h2>
+          <p style="color: var(--gray-500); margin-top: 1rem;">Những thiết bị công nghệ đỉnh cao vừa được ra mắt.</p>
+        </div>
+        <a href="products.html" class="btn btn-outline">Xem tất cả <i class="fa-solid fa-arrow-right"></i></a>
+      </div>
+
+      <div class="products-grid">
+        <!-- Product 1 -->
+        <div class="product-card">
+          <div class="product-badge">New</div>
+          <a href="#" class="product-image-container">
+            <img
+              src="https://images.unsplash.com/photo-1618366712010-f4ae9c647dcb?ixlib=rb-1.2.1&auto=format&fit=crop&w=600&q=80"
+              alt="Premium Wireless Headphones">
+            <div class="product-actions" onclick="event.preventDefault();">
+              <button class="btn-action" aria-label="Add to Wishlist" title="Yêu thích"><i
+                  class="fa-regular fa-heart"></i></button>
+              <button class="btn-action" aria-label="Quick View" title="Xem nhanh"><i
+                  class="fa-regular fa-eye"></i></button>
+              <button class="btn-action" aria-label="Add to Cart" title="Thêm vào giỏ"><i
+                  class="fa-solid fa-bag-shopping"></i></button>
+            </div>
+          </a>
+          <div class="product-info">
+            <span class="product-category">Âm thanh</span>
+            <a href="#" class="product-title">Tai nghe Chống ồn Không dây Sony WH-1000XM5</a>
+            <div class="product-rating">
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star-half-stroke"></i>
+              <span style="color: var(--gray-500); font-size: 0.8rem; margin-left: 0.5rem;">(128)</span>
+            </div>
+            <div class="product-price-row">
+              <span class="product-price">8.490.000₫</span>
+              <span class="product-old-price">9.500.000₫</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Product 2 -->
+        <div class="product-card">
+          <a href="#" class="product-image-container">
+            <img
+              src="https://images.unsplash.com/photo-1546868871-7041f2a55e12?ixlib=rb-1.2.1&auto=format&fit=crop&w=600&q=80"
+              alt="Smart Watch Series 8">
+            <div class="product-actions" onclick="event.preventDefault();">
+              <button class="btn-action" aria-label="Add to Wishlist"><i class="fa-regular fa-heart"></i></button>
+              <button class="btn-action" aria-label="Quick View"><i class="fa-regular fa-eye"></i></button>
+              <button class="btn-action" aria-label="Add to Cart"><i class="fa-solid fa-bag-shopping"></i></button>
+            </div>
+          </a>
+          <div class="product-info">
+            <span class="product-category">Smartwatch</span>
+            <a href="#" class="product-title">Đồng hồ Thông minh Apple Watch Series 8</a>
+            <div class="product-rating">
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+              <span style="color: var(--gray-500); font-size: 0.8rem; margin-left: 0.5rem;">(342)</span>
+            </div>
+            <div class="product-price-row">
+              <span class="product-price">10.990.000₫</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Product 3 -->
+        <div class="product-card">
+          <div class="product-badge" style="background-color: #EF4444;">Hot</div>
+          <a href="#" class="product-image-container">
+            <img
+              src="https://images.unsplash.com/photo-1593642702821-c823b281624c?ixlib=rb-1.2.1&auto=format&fit=crop&w=600&q=80"
+              alt="Gaming Laptop">
+            <div class="product-actions" onclick="event.preventDefault();">
+              <button class="btn-action" aria-label="Add to Wishlist"><i class="fa-regular fa-heart"></i></button>
+              <button class="btn-action" aria-label="Quick View"><i class="fa-regular fa-eye"></i></button>
+              <button class="btn-action" aria-label="Add to Cart"><i class="fa-solid fa-bag-shopping"></i></button>
+            </div>
+          </a>
+          <div class="product-info">
+            <span class="product-category">Laptop</span>
+            <a href="#" class="product-title">Laptop Gaming Dell Alienware m15 R7 (RTX 3070 Ti)</a>
+            <div class="product-rating">
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-regular fa-star"></i>
+              <span style="color: var(--gray-500); font-size: 0.8rem; margin-left: 0.5rem;">(64)</span>
+            </div>
+            <div class="product-price-row">
+              <span class="product-price">45.000.000₫</span>
+              <span class="product-old-price">52.990.000₫</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Product 4 -->
+        <div class="product-card">
+          <a href="#" class="product-image-container">
+            <img
+              src="https://images.unsplash.com/photo-1526406915894-7bcd65f60845?ixlib=rb-1.2.1&auto=format&fit=crop&w=600&q=80"
+              alt="Mechanical Keyboard">
+            <div class="product-actions" onclick="event.preventDefault();">
+              <button class="btn-action" aria-label="Add to Wishlist"><i class="fa-regular fa-heart"></i></button>
+              <button class="btn-action" aria-label="Quick View"><i class="fa-regular fa-eye"></i></button>
+              <button class="btn-action" aria-label="Add to Cart"><i class="fa-solid fa-bag-shopping"></i></button>
+            </div>
+          </a>
+          <div class="product-info">
+            <span class="product-category">Phụ kiện</span>
+            <a href="#" class="product-title">Bàn phím Cơ Không dây Keychron K2 Pro (Thân Nhôm)</a>
+            <div class="product-rating">
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+              <span style="color: var(--gray-500); font-size: 0.8rem; margin-left: 0.5rem;">(215)</span>
+            </div>
+            <div class="product-price-row">
+              <span class="product-price">2.790.000₫</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA Section -->
+  <section class="cta">
+    <div class="cta-content container">
+      <h2>Trở thành Thành viên Của chợ đồ cũ 24h</h2>
+      <p>Đăng ký nhận bản tin để nhận mã giảm giá 10% cho đơn hàng đầu tiên và cập nhật những sản phẩm công nghệ mới
+        nhất.</p>
+      <div style="display: flex; gap: 1rem; max-width: 500px; margin: 0 auto; flex-wrap: wrap;">
+        <input type="email" placeholder="Nhập email của bạn..."
+          style="flex-grow: 1; padding: 1rem 1.5rem; border-radius: var(--radius-md); border: none; font-size: 1rem; font-family: inherit; outline: none;">
+        <button class="btn btn-primary" style="flex-grow: 1; min-width: 150px;">Đăng ký <i
+            class="fa-regular fa-paper-plane"></i></button>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="index.html" class="logo">
+            <i class="fa-solid fa-microchip"></i>
+            <span>Chợ Đồ Cũ</span>24h
+          </a>
+          <p>Điểm đến lý tưởng cho những tín đồ công nghệ, cung cấp các sản phẩm thiết bị điện tử, smarthome và phụ kiện
+            chất lượng cao với dịch vụ xuất sắc.</p>
+          <div class="social-links">
+            <a href="#" class="social-link"><i class="fa-brands fa-facebook-f"></i></a>
+            <a href="#" class="social-link"><i class="fa-brands fa-instagram"></i></a>
+            <a href="#" class="social-link"><i class="fa-brands fa-twitter"></i></a>
+            <a href="#" class="social-link"><i class="fa-brands fa-youtube"></i></a>
+          </div>
+        </div>
+
+        <div>
+          <h4 class="footer-title">Về Chúng tôi</h4>
+          <ul class="footer-links">
+            <li><a href="about.html">Giới thiệu chợ đồ cũ 24h</a></li>
+            <li><a href="#">Tuyển dụng</a></li>
+            <li><a href="#">Tin tức công nghệ</a></li>
+            <li><a href="#">Hệ thống cửa hàng</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h4 class="footer-title">Dịch vụ Khách hàng</h4>
+          <ul class="footer-links">
+            <li><a href="#">Trung tâm Hỗ trợ</a></li>
+            <li><a href="#">Chính sách Đổi trả</a></li>
+            <li><a href="#">Chính sách Bảo hành</a></li>
+            <li><a href="#">Phương thức Thanh toán</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h4 class="footer-title">Liên hệ</h4>
+          <ul class="footer-links">
+            <li style="display: flex; gap: 0.75rem; color: var(--gray-400);">
+              <i class="fa-solid fa-location-dot" style="margin-top: 5px; color: var(--primary);"></i>
+              <span>123 Đường Công Nghệ, Quận 1, TP. Hồ Chí Minh</span>
+            </li>
+            <li style="display: flex; gap: 0.75rem; color: var(--gray-400);">
+              <i class="fa-solid fa-phone" style="margin-top: 5px; color: var(--primary);"></i>
+              <span>1900 1234 (Miễn phí)</span>
+            </li>
+            <li style="display: flex; gap: 0.75rem; color: var(--gray-400);">
+              <i class="fa-solid fa-envelope" style="margin-top: 5px; color: var(--primary);"></i>
+              <span>support@chodoocu24h.vn</span>
+            </li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>&copy; 2026 chợ đồ cũ 24h. Tất cả các quyền được bảo lưu. Thiết kế và phát triển với <i
+            class="fa-solid fa-heart" style="color: #EF4444;"></i></p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Scripts -->
+  <script src="script.js"></script>
+</body>
+
+</html>
